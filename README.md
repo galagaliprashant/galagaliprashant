@@ -104,7 +104,6 @@ pipeline:
 
 | Project | What it shows | Status |
 |---|---|---|
-| [**sdet-builder-portfolio**](https://github.com/galagaliprashant/sdet-builder-portfolio) | Python monorepo: API, contract, web, mobile, IoT/MQTT and performance suites with CI | 🚧 Building in public |
 
 ---
 
