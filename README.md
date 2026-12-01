@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/prasshanth-galagali/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/galagaliprashant/sdet-builder-portfolio"><img src="https://img.shields.io/badge/Monorepo-SDET%20Builder%20Portfolio-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="SDET Builder Portfolio"></a>
+  <a href="https://galagaliprashant.github.io"><img src="https://img.shields.io/badge/Website-galagaliprashant.github.io-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="mailto:galagaliprashanth@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
@@ -17,7 +17,7 @@
 Senior SDET with **9+ years** in quality engineering across **IoT devices, mobile apps, backend APIs and cloud**: voice-controlled smart devices at **Samsung R&D (Bixby)**, fintech microservices at **Grab**, and today a connected **aerospace IoT** product where I'm the only QA engineer.
 
 - 🔭 **Current focus:** End-to-end quality for a product where data flows device → mobile app → AWS → APIs → web dashboard.
-- 🛠️ **Building in public:** [`sdet-builder-portfolio`](https://github.com/galagaliprashant/sdet-builder-portfolio), with weekly progress in its journey log.
+- 🛠️ **Building in public:** [galagaliprashant.github.io](https://galagaliprashant.github.io) and [`SDET-university`](https://github.com/galagaliprashant/SDET-university).
 - 🌱 **Learning now:** pytest in depth, Docker, SQL for test validation, AWS fundamentals.
 
 ---
@@ -49,7 +49,7 @@ Senior SDET with **9+ years** in quality engineering across **IoT devices, mobil
 | **Load-testing setup adopted by another team** | No way to check how the backend behaves under load | k6 set up and handed over to the IT team |
 | **A website + Android and iOS apps** for an education client | The client needed a digital presence and an app for students | Built and delivered end to end |
 | **An AI-driven QA platform** (Python) | Writing test artifacts by hand is slow and inconsistent | Generates a full QA artifact suite from YAML requirements · 🚧 building |
-| **[sdet-builder-portfolio](https://github.com/galagaliprashant/sdet-builder-portfolio)** | Show real skills with code, not claims | Public Python monorepo, built in public · 🚧 |
+| **[SDET-Architect-Portfolio](https://github.com/galagaliprashant/SDET-Architect-Portfolio)** | Show real skills with code, not claims | Sauce Labs mobile cloud tests + Headless CRUD Validator · ✅ |
 
 ### How I think as a builder
 
